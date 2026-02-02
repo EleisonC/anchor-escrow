@@ -15,3 +15,9 @@
 [2026-01-31--16-29-52 INFO parity_ws::io] Accepted a new tcp connection from 127.0.0.1:62281.
 [2026-01-31--16-30-17 INFO parity_ws::io] Accepted a new tcp connection from 127.0.0.1:62541.
 [2026-01-31--16-30-20 INFO parity_ws::io] Accepted a new tcp connection from 127.0.0.1:62546.
+[2026-02-01--13-03-51 INFO actix_server::worker] shutting down idle worker
+[2026-02-01--13-03-51 INFO actix_server::worker] shutting down idle worker
+[2026-02-01--13-03-51 INFO actix_server::worker] shutting down idle worker
+[2026-02-01--13-03-51 INFO actix_server::accept] accept thread stopped
+[2026-02-01--13-03-51 INFO actix_server::worker] shutting down idle worker
+[2026-02-01--13-03-51 INFO actix_server::worker] shutting down idle worker
